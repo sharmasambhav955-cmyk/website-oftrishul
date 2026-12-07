@@ -1,7 +1,7 @@
 /* ============ EDIT THIS FILE ============ */
 window.TRISHUL_CONFIG = {
   // Paste your Windows installer URL here when it is ready.
-  windowsDownloadUrl: "https://github.com/sharmasambhav955-cmyk/TrishulCore/releases/download/v3.1.3/TrishulLauncher-Setup-3.1.3.exe",
+  windowsDownloadUrl: "https://github.com/sharmasambhav955-cmyk/TrishulCore/releases/download/v3.1.4/TrishulLauncher-Setup-3.1.4.exe",
 
   // Launcher version shown on the download page.
   version: "3.1.3",
